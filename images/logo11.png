@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <g fill="#F5B900">
+    <path d="M300 35 A105 105 0 0 1 405 140 L390 140 A90 90 0 0 0 210 140 L195 140 A105 105 0 0 1 300 35Z"></path>
+    <g transform="translate(300 125)">
+      <path d="M0 -120 V-155 M-55 -105 L-70 -135 M55 -105 L70 -135 M-100 -65 L-125 -85 M100 -65 L125 -85" stroke="#F5B900" stroke-width="12" stroke-linecap="round"></path>
+    </g>
+  </g>
+  <g fill="#087443">
+    <path d="M285 235 C220 190 165 175 130 115 C125 105 112 108 112 123 C115 168 157 213 225 260 L285 280Z"></path>
+    <path d="M315 235 C380 190 435 175 470 115 C475 105 488 108 488 123 C485 168 443 213 375 260 L315 280Z"></path>
+    <circle cx="260" cy="155" r="20"></circle>
+    <circle cx="340" cy="155" r="20"></circle>
+    <path d="M225 220 Q225 175 260 175 Q295 175 295 220Z"></path>
+    <path d="M305 220 Q305 175 340 175 Q375 175 375 220Z"></path>
+  </g>
+  <text x="300" y="315" font-size="48" font-weight="bold" text-anchor="middle" fill="#087443">Des pleurs</text>
+  <text x="300" y="360" font-size="48" font-weight="bold" text-anchor="middle" fill="#EF8B18">au sourire</text>
+</svg>
