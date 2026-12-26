@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Des pleurs au sourire / Faire un don</title>
+    <link rel="shortcut icon" href="images/logo_des_pleurs_au_sourire.png" type="image/x-icon">
+     <link rel="stylesheet" href="styles/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</head>
+</head>
+
+<body>
+
+    <header class="header d-flex justify-space-between p-2 sm-md-xxl">
+        <div class="logo">
+            <a href="index.html"><img src="images/logo_des_pleurs_au_sourire.png" alt="logo de l'ONG" width="80"></a>
+        </div>
+        <nav class="nav">
+            <ul class="list-item list-unstyled d-flex p-4 mx-5">
+                <li><a href="index.html" class="nav_link">Accueil</a></li>
+                <li><a href="" class="nav_link">Se connecter</a></li>
+                <li><a href="" class="nav_link">S'inscrire</a></li>
+                <li><a href="" class="nav_link">Contacts</a></li>
+                <li><a href="" class="nav_link">FaQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="formulaire">
+        <form action="submit" method="get">
+            <label for="dons"> Que voulez-vous offrir?</label>
+             <!-- multiple size="4" pour un deflile droulant --> 
+            <select name="gift" id="gift" class="form-select form-select-lg mb-3">
+                <optgroup label="Types de dons">
+                <option value="none" id="gift-categories"></option>
+                <optgroup label="Dons finaciers" id="devises">
+                <option value="USD">USD</option>
+                <option value="USD">EURO</option>
+                <option value="USD">FCFA</option>
+                <option value="USD">Autres: Veuillez entrer manuellement</option>
+                <optgroup label="Dons en nature" id="nature">
+                    <option value="none"></option>
+                    <option value="clothes">Vetements</option>
+                    <option value="food">Nourritures</option>
+                    <option value="services">Bureautiques</option>
+                    <option value="school">Fournitures scolaires</option>
+                </optgroup>
+
+                <optgroup label="Donations et legs d'héritage"id="legs">
+                <option value="none"></option>
+                <option value="house" >Maison</option>
+                <option value="ground" >Parcelle</option>
+                <option value="house" >Biens mobiliers</option>
+                <option value="house" >Autres</option>
+                </optgroup>
+                </optgroup>
+            </select>
+
+            <button type="submit" class="btn btn bg-success rounded-3  btn-lg mb-5"><a href="" class="text-light text-decoration-none">Transmettre</a></button>
+            <button type="reset" class="btn btn bg-danger rounded-3  btn-lg mb-5 ms-5"><a href="" class="text-light text-decoration-none">Annuler</a></button>
+           
+        </form>
+
+        
+
+    </main>
+    <button type="button" class="btn btn bg-primary bg-gradient  rounded-2 mb-5 btn-lg"><a href="" class=" activity text-decoration-none text-light">Nos Activités</a></button>
+    <button type="button" class="btn btn bg-danger bg-gradient  rounded-2 mb-5 btn-lg"><a href="" class=" activity text-decoration-none text-light">Nos besoins actuels</a></button>
+    <button type="button" class="btn btn bg-warning bg-gradient  rounded-2 mb-5 btn-lg"><a href="" class=" activity text-decoration-none text-light">Recrutements</a></button>
+    <button type="button" class="btn btn bg-success bg-gradient  rounded-2 mb-5 btn-lg"><a href="" class=" activity text-decoration-none text-light">Nos partenaires</a></button>
+    <button type="button" class="btn btn bg-secondary bg-gradient  rounded-2 mb-5 btn-lg"><a href="" class=" activity text-decoration-none text-light">Nos differents sites</a></button>
+    <button type="button" class="btn btn bg-info bg-gradient  rounded-2 mb-5 btn-lg"><a href="" class=" activity text-decoration-none text-light">Voir plus</a></button>
+
+</body>
+
+</html>

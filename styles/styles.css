@@ -32,16 +32,11 @@ body {
     padding: 5px;
     transition: background-color 0.3s ease;
 }
-
-/**.nav_link:hover {
+    
+.nav_link:hover {
     background-color: #8a7403;
 
 }
-
-.logo:hover {
-    background-color: #538d9d;
-}
-**/
 
 .link {
     text-decoration: none;
@@ -86,7 +81,8 @@ body {
     font-family: monospace;
 }**/
 
-.appli {
+
+.accroche {
     text-align: center;
     overflow: hidden;
     border-right: solid 0.1em;

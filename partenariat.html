@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,33 +14,23 @@
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
         crossorigin="anonymous"></script>
 </head>
+
 <body>
-<header class="header bg-dark bg-gradient rounded-3 position-sticky top-0">
+    <header class="header position-sticky top-0 d-flex align-items-center justify-space-between">
         <div class="logo">
             <a href="index.html" class="link" target="_blank">
                 <img src="images/logo_des_pleurs_au_sourire.png" alt="Image de l'ONG" class="image img-fluid"
                     width="100">
             </a>
         </div>
-        <div class="nav bg-light p-1 m-1 rounded-3">
-            <ul class="nav_list">
-                <button type="button" class="button rounded-2 p-2 m-2 bg-dark bg-gradient">
-                    <li class="nav_item"><a href="#faire_un_don" class="nav_link rounded-3">Faire un don</a>
-                    </li>
-                </button>
-
-                <button type="button" class="button rounded-3 p-2 m-2 bg-dark bg-gradient">
-                    <li class="nav_item"><a href="#benevoles" class="nav_link rounded-3">Benevoles</a></li>
-                </button>
-                <button type="button" class="button rounded-3 p-2 m-2 bg-dark bg-gradient">
-                    <li class="nav_item"><a href="partenariat.html" class="nav_link rounded-3" target="_blank">Devenir partenaire</a></li>
-                </button>
-                <button type="button" class="button rounded-3 p-2 m-2 bg-dark bg-gradient">
-                    <a href="#activites" class="nav_link rounded-3">Activités</a></li>
-
-                </button>
-                <li class="nav_item">
-
+        <div class="nav bg-light m-1 rounded-2">
+            <ul class="nav_list list-unstyled d-flex align-items-center justify-center">
+                <li class="nav_item"><a href="donateur.html" class="nav_link">Faire un don</a>
+                </li>
+                <li class="nav_item"><a href="#benevoles" class="nav_link">Benevoles</a></li>
+                <li class="nav_item"><a href="partenariat.html" class="nav_link" target="_blank">Devenir
+                        partenaire</a></li>
+                <li class="nav_item"><a href="#activites" class="nav_link">Activités</a></li>
             </ul>
         </div>
 
@@ -48,20 +39,21 @@
     <h1 class="titre text-center">Devenir partenaire de notre structure</h1>
     <!-- Fromulaire-->
 
-   <form action="/submit-form" method="post" class="form w-50 mx-auto mt-4 lg-2 py-3 p-4">
-     <label for="sname">Votre nom: </label>
-     <input type="text" id="sname" name="user_name" required> <br>
-     <label for="fname">Prénom (s): </label>
-     <input type="text" id="fname" name="user_name" required> <br>
-     <label for="email">Votre Adresse E-Mail valide: </label>
-     <input type="email" id="email" name="user_mail" required> <br>
-     <label for="contact">Votre Numero de telephone (Whatsapp si possible): </label>
-     <input type="phone" id="phone" name="user_phone" required>
-     <div class="button">
-        <button type="submit" class="btn btn-success rounded-3 valider w-75 mt-5 ms-5 h-20">Valider</button>
-     </div>
-   </form>
+    <form action="/submit-form" method="post" class="form w-50 mx-auto mt-4">
+        <label for="sname">Votre nom: </label>
+        <input type="text" id="sname" name="user_name" required> <br>
+        <label for="fname">Prénom (s): </label>
+        <input type="text" id="fname" name="user_name" required> <br>
+        <label for="email">Votre Adresse E-Mail valide: </label>
+        <input type="email" id="email" name="user_mail" required> <br>
+        <label for="contact">Votre Numero de telephone (Whatsapp si possible): </label>
+        <input type="phone" id="phone" name="user_phone" required>
+        <div class="button">
+            <button type="submit" class="btn btn-success rounded-3 valider w-75 mt-5 ms-5 h-20">Valider</button>
+        </div>
+    </form>
 
-    
+
 </body>
+
 </html>
